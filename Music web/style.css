@@ -1,0 +1,221 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #e8d7f9;
+    scroll-behavior: smooth;
+}
+
+nav {
+    top: 0;
+    background: #5b3385;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 10px 10px;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(242, 130, 235);
+    font-size: 20px;
+    font-weight: bold;
+}
+nav a:hover{
+    text-decoration: underline;
+    color: #d9b3ff;
+}
+.hero-section{
+    margin-top: 30px;
+    width: 100%;
+    height:450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position:relative;
+}
+.hero-section img{
+    width: 100%;
+    height:100%;
+    position: absolute;
+    text-align: center;
+}
+.hero-text{
+    margin-left: 300px;
+    display: flex;
+    justify-content: right;
+    flex-direction: column;
+    position:absolute;
+    align-items: center;
+  text-overflow: clip;
+  margin-right: 300px;
+  color: antiquewhite;
+  
+}
+.hero-text h2{
+    display: flex;
+    flex-direction: column;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    justify-content: right;
+    color:aliceblue;
+}
+
+.hero-text p {
+    font-size: 21px;
+    margin-bottom: 20px;
+font-family: 'Times New Roman', Times, serif;
+justify-content: center;
+display: flex;
+
+}
+
+.hero-btn {
+    padding: 12px 25px;
+    background-color:#9933ff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background:#e0b3ff;
+    transform:translateY(-10px);
+    transition: all ease-in-out 0.5s;
+    box-shadow: 10px solid plum;
+    color: #5b3385;
+}
+.player-section {
+    font-family: 'Times New Roman', Times, serif;
+    width: 90%;
+    margin: 30px auto;
+    background:  #d9b3ff;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+    box-shadow: 5px #5b3385;
+}
+.playlist {
+    display: flex;
+    gap:30px;
+}
+
+.song {
+    width: 200px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.song img {
+    width:200px;
+    height: 200px;
+    border-radius: 10px;
+    gap: 80px;
+}
+
+.song:hover {
+    background: #f0d9ff;
+}
+
+.active {
+    background: #e0b3ff;
+}
+
+.controls button {
+    padding: 10px;
+    margin: 10px;
+    background: #cc99ff;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background: #d9b3ff;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+.playlist {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+.contact{
+    background-color: #5b3385;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+.contact h1{
+    font-size: 30px;
+    margin-bottom: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #c0a1e0;
+}
+.link{
+    text-align: left;
+    text-decoration: none;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    flex-direction: row;
+    color: #f0d9ff;
+    font-size: 10px;
+    gap: 140px;
+}
+.link h1{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.link-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 10px;
+    background-color: transparent;
+  border:1px solid black;
+  border-radius: 4px;
+  width: 120px;
+  height: 50px;
+    color: #f0d9ff;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+.link-btn:hover{
+    background-color: rgb(240, 217, 251);
+    transform:translateY(-10px);
+    transition: all ease-in-out 0.3s;
+}
+.link h1:hover{
+    color: black;
+}

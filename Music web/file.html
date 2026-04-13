@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1>Music Hub  </h1>
+    <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#player">Player</a></li>
+        <li><a href="#footer">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero-section" id="hero">
+      <img  src="WhatsApp Image 2026-04-13 at 9.19.43 AM.jpeg" alt="">
+    <div class="hero-text">
+       <h2>Enjoy Music Anytime </h2>
+        <p>Listen to your favorite songs with a simple and easy-to-use music player.</p>
+        <a href="#player">
+            <button class="hero-btn">Start Listening</button>
+        </a>
+    </div>
+</section>
+
+<section class="player-section" id="player">
+
+    <h2>Music Player</h2>
+
+    <h1 id="title">Select a song</h1>
+    <h1 id="time">00:00 / 00:00</h1>
+<audio id="audio"></audio>
+
+    <input type="range" id="progress">
+
+    <div class="controls">
+        <button onclick="prevSong()">⏮</button>
+        <button onclick="playPause()" id="playBtn">▶</button>
+        <button onclick="nextSong()">⏭</button>
+    </div>
+     <label><h1>Volume:</h1></label>
+    <input type="range" id="volume" min="0" max="1" step="0.1">
+
+    <div class="playlist">
+        <div class="song" onclick="playSong(0)">
+            <img src="image copy 6.png">
+            <p>Piano Music</p>
+        </div>
+
+        <div class="song" onclick="playSong(1)">
+            <img src="image copy 2.png">
+            <p>The Beat of Nature</p>
+        </div>
+
+        <div class="song" onclick="playSong(2)">
+            <img src="image copy 3.png">
+            <p>Lofi Chill</p>
+        </div>
+          <div class="song" onclick="playSong(3)">
+            <img src="image copy 4.png">
+            <p>Acoustic Guitar</p>
+        </div>
+          <div class="song" onclick="playSong(4)">
+            <img src="image copy 5.png">
+            <p>Rap Beat</p>
+        </div>
+          <div class="song" onclick="playSong(5)">
+            <img src="image copy.png">
+            <p>Hip-Hop Background</p>
+        </div>
+    </div>
+
+    
+
+   
+
+</section>
+<section  class="contact "  id="footer">
+    <h1>Join us on</h1>
+    <ul class="link">
+<li class="link">
+   <button class="link-btn"><h1>Facebook</h1></button>
+   <button class="link-btn"><h1>Twitter</h1></button>
+   <button class="link-btn"><h1>TikTok</h1></button>
+   <button class="link-btn"><h1>Instagram</h1></button>
+</li>
+    </ul>
+</section>
+
+<footer >
+    <p>© 2026 Music Hub. Made by Faryal Fatima</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
